@@ -6,7 +6,7 @@ It is written in [Laravel](http://laravel.com) and using [Twitter Bootstrap](htt
 
 ### Documentation
 
- * [Caching systems](Caching) - The system of internal caches used within the programmes plant.
+ * [Caching systems](https://github.com/unikent/programmes-plant/wiki/Caching) - The system of internal caches used within the programmes plant.
  * [SimpleData Model](SimpleData) - A generic base model used to provide a default set of functionality.
  * [Revisionable Model](Revisionable) - How are internal revisioning system functions.
  * [Mutatable Model](Mutatable) - How we allow data models to be altered and extended from within the system.
