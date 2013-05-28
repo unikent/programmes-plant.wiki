@@ -9,6 +9,6 @@ The Programmes Plant is written in the [Laravel](http://laravel.com) PHP framewo
 The links below will provide further breakdowns of certain aspects of the architecture of the Programmes Plant.
 
  * [Caching systems](https://github.com/unikent/programmes-plant/wiki/Caching) - The system of internal caches used within the programmes plant.
- * [SimpleData Model](SimpleData) - A generic base model used to provide a default set of functionality.
+ * [SimpleData Model](wiki/SimpleData-Model) - A generic base model used to provide a default set of functionality.
  * [Revisionable Model](Revisionable) - How are internal revisioning system functions.
  * [Mutatable Model](Mutatable) - How we allow data models to be altered and extended from within the system.
