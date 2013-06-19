@@ -15,3 +15,5 @@ Alternatively you can use capistrano to do the whole operation without logging i
     bundle exec cap www-dev artisan:rollover -s coursetype=ug -s year1=2014 -s year2=2015 -s memory=512
 
 where of course you can change coursetype to ug/pg, vary the source and target years, and modify the memory (in MB).
+
+Note that the capistrano deploy asks for confirmation before running, so typing in the above is safe to run even if you've made a slight mistake in the year or coursetype because you'll have a chance to back out.
