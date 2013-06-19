@@ -2,7 +2,7 @@ Rolling all UG or PG programmes in one year over to the next, can be achieved by
 
 This task is designed to aid in the annual rollover process and may resemble the following
 
-   php artisan rollover:ug 2012 2013 --env=local
+    php artisan rollover:ug 2012 2013 --env=local
 
 The command requires both a "from" year (2012 in the above) and a to year (2013 in the above), and can be run with either UG or PG programmes. The laravel env setting may also need to be provided to ensure the task is run using the correct config.
 
