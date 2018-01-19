@@ -10,6 +10,10 @@ If you need to roll over a large number of programmes, you may also need to incr
 
     php -d memory_limit=512M artisan rollover:ug 2014 2015 --env=www-dev
 
+To also roll over overridable fields etc, run
+
+    php -d memory_limit=512M artisan rollover:settings ug 2018 2019 --env=www-dev
+
 Alternatively you can use capistrano to do the whole operation without logging into the remote server. Just type something along the lines of:
 
     bundle exec cap www-dev artisan:rollover -s coursetype=ug -s year1=2014 -s year2=2015 -s memory=512
