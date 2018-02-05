@@ -4,7 +4,7 @@ The Programmes Plant is part of the [XCRI-CAP project](http://www.kent.ac.uk/is/
 
 ### Documentation
 
-The Programmes Plant is written in the [Laravel](http://laravel.com) PHP framework and using [Twitter Bootstrap](http://twitter.github.com/bootstrap/) to implement its user interface. Laravel provides the [Routing](blob/develop/application/routes.php), [Controller](tree/develop/application/controllers), [Model](tree/develop/application/models), and [View](tree/develop/application/views) infrastructure for the application. Models in particular make use of the Laravel [Eloquent ORM] (http://laravel.com/docs/database/eloquent) which provides an expressive way of working with a databases, in this case, a MySQL database.
+The Programmes Plant is written in the [Laravel](http://laravel.com) PHP framework and using [Twitter Bootstrap](http://twitter.github.com/bootstrap/) to implement its user interface. Laravel provides the [Routing](blob/develop/application/routes.php), [Controller](tree/develop/application/controllers), [Model](tree/develop/application/models), and [View](tree/develop/application/views) infrastructure for the application. Models in particular make use of the Laravel [Eloquent ORM](http://laravel.com/docs/database/eloquent) which provides an expressive way of working with a databases, in this case, a MySQL database.
 
 The links below will provide further breakdowns of certain aspects of the architecture of the Programmes Plant.
 
